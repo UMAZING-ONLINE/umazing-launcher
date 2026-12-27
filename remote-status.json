@@ -3,8 +3,8 @@
   "Maintenance": {
     "Enabled": false,
     "Title": "Технические работы",
-    "Message": "Устанавливаем зимнее обновление на сервер WINTER. Доступ откроется сразу после проверки.",
-    "Eta": "до 18:00 МСК",
+    "Message": "Test",
+    "Eta": "Test",
     "BlockLaunch": true
   },
   "News": [
