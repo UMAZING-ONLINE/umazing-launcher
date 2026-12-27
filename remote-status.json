@@ -1,7 +1,7 @@
 {
   "UpdatedAt": "2026-12-27 03:30",
   "Maintenance": {
-    "Enabled": false,
+    "Enabled": true,
     "Title": "Технические работы",
     "Message": "Test",
     "Eta": "Test",
