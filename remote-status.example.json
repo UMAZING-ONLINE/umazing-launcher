@@ -1,0 +1,56 @@
+{
+  "UpdatedAt": "2026-12-27 03:30",
+  "Maintenance": {
+    "Enabled": false,
+    "Title": "Технические работы",
+    "Message": "Устанавливаем зимнее обновление на сервер WINTER. Доступ откроется сразу после проверки.",
+    "Eta": "до 18:00 МСК",
+    "BlockLaunch": true
+  },
+  "News": [
+    {
+      "HighlightPrefix": "Открытие проекта",
+      "TitleRest": " — сервер WINTER скоро онлайн!",
+      "Timestamp": "сегодня",
+      "AccentColorHex": "#38BDF8",
+      "Body": "Эта новость загружается из онлайн-файла remote-status.json! Разместите его на GitHub (Raw) или своём хостинге и обновляйте новости и статус техработ без пересборки лаунчера.",
+      "Url": ""
+    },
+    {
+      "HighlightPrefix": "Обновление 1.0.1",
+      "TitleRest": " — онлайн-новости и техработы",
+      "Timestamp": "сегодня",
+      "AccentColorHex": "#F59E0B",
+      "Body": "Чтобы включить баннер технических работ для всех игроков, поменяйте \"Enabled\": true в секции \"Maintenance\" внутри этого JSON-файла.",
+      "Url": ""
+    },
+    {
+      "HighlightPrefix": "События и ивенты",
+      "TitleRest": " на сервере WINTER",
+      "Timestamp": "скоро",
+      "AccentColorHex": "#818CF8",
+      "Body": "Следите за новостями проекта прямо в лаунчере.",
+      "Url": ""
+    },
+    {
+      "HighlightPrefix": "Зимний марафон",
+      "TitleRest": " и подарки игрокам",
+      "Timestamp": "скоро",
+      "AccentColorHex": "#4ADE80",
+      "Body": "Включите или отключите фоновый снегопад в Настройках лаунчера.",
+      "Url": ""
+    }
+  ],
+  "Servers": [
+    {
+      "Id": "winter",
+      "Badge": "новый",
+      "BadgeType": "new",
+      "Ip": "",
+      "Port": 7777,
+      "MaxPlayers": 1000,
+      "InMaintenance": false,
+      "MaintenanceNote": ""
+    }
+  ]
+}
