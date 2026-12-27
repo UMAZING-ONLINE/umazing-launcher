@@ -3,8 +3,8 @@
   "Maintenance": {
     "Enabled": true,
     "Title": "Технические работы",
-    "Message": "Test",
-    "Eta": "Test",
+    "Message": "Технические работы",
+    "Eta": "Технические работы",
     "BlockLaunch": true
   },
   "News": [
